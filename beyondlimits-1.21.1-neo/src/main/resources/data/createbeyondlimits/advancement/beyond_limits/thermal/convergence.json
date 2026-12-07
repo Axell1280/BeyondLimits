@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:hopper" },
+    "title": { "text": "All Back to One", "type": "text", "color": "gold" },
+    "description": { "text": "Merge two branches into a single node — the series tax is forgotten and downstream reads full strength", "type": "text", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/split",
+  "criteria": {
+    "convergence": {
+      "trigger": "createbeyondlimits:thermal_convergence"
+    }
+  },
+  "requirements": [ [ "convergence" ] ]
+}

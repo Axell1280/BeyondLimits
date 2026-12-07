@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "createbeyondlimits:thermal_conductor" },
+    "title": { "text": "Wide Open Throttle", "type": "text", "color": "gold" },
+    "description": { "text": "Nine or more sources under one drain — 200% flow, pressure's holding", "type": "text", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/siphon",
+  "criteria": {
+    "full_flow": {
+      "trigger": "createbeyondlimits:thermal_full_flow"
+    }
+  },
+  "requirements": [ [ "full_flow" ] ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "SPS",
+    "M M"
+  ],
+  "key": {
+    "S": {
+      "item": "createbeyondlimits:galvanized_iron_sheet"
+    },
+    "P": {
+      "item": "createbeyondlimits:thermal_pipe"
+    },
+    "M": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "result": {
+    "id": "createbeyondlimits:thermal_outflow",
+    "count": 1
+  }
+}

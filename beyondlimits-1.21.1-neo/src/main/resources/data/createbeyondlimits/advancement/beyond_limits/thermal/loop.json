@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "createbeyondlimits:thermal_outflow" },
+    "title": { "text": "Closing the Loop", "type": "text", "color": "light_purple" },
+    "description": { "text": "Aim the Outflow back at its own source — the pool conjures from nothing and thermodynamics takes the day off", "type": "text", "color": "white" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/tapped",
+  "criteria": {
+    "loop_formed": {
+      "trigger": "createbeyondlimits:thermal_loop_formed"
+    }
+  },
+  "requirements": [ [ "loop_formed" ] ]
+}

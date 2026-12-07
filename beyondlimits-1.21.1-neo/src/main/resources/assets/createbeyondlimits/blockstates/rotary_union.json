@@ -1,0 +1,20 @@
+{
+  "multipart": [
+    {
+      "when": { "facing": "north" },
+      "apply": { "model": "createbeyondlimits:block/rotary_union/casing_north" }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": { "model": "createbeyondlimits:block/rotary_union/casing_east" }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": { "model": "createbeyondlimits:block/rotary_union/casing_south" }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": { "model": "createbeyondlimits:block/rotary_union/casing_west" }
+    }
+  ]
+}

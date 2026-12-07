@@ -1,0 +1,149 @@
+{
+  "createbeyondlimits.ponder.cinder.header": "لهيب الجحيم",
+  "createbeyondlimits.ponder.cinder.text_1": "§6تم ربط روحك!§r أصبح المدى يشمل الجحيم بالكامل.",
+  "createbeyondlimits.ponder.cinder.text_2": "التأثيرات النشطة:\n- مقاومة النار\n- سرعة التعدين",
+  "createbeyondlimits.ponder.cinder.text_3": "§cتعارض!§r روحك مرتبطة بعطر آخر بالفعل.",
+  "createbeyondlimits.ponder.cinder.text_4": "التفاعل أثناء الارتباط يسبب §42 ضرر§r كتحذير.",
+  "createbeyondlimits.ponder.cinder.text_5": "حطم §eالمصدر الأصلي§r لتحرير روحك.",
+  "createbeyondlimits.ponder.cinder.text_6": "تحررت روحك! تم §aربط§r العطر الجديد.",
+  "createbeyondlimits.ponder.cinder.text_7": "سيبقى هذا §cمغلقًا§r لأن روحك مرتبطة بالمصدر الآخر.",
+
+  "createbeyondlimits.ponder.malice.header": "قوة الضغينة",
+  "createbeyondlimits.ponder.malice.text_1": "§6تم ربط روحك!§r أصبح المدى يشمل الجحيم بالكامل.",
+  "createbeyondlimits.ponder.malice.text_2": "التأثيرات النشطة:\n- القوة\n- زيادة الصحة القصوى",
+  "createbeyondlimits.ponder.malice.text_3": "§cتعارض!§r روحك مرتبطة بمصدر آخر حاليًا.",
+  "createbeyondlimits.ponder.malice.text_4": "محاولة فرض ارتباط جديد تسبب §42 ضرر§r.",
+  "createbeyondlimits.ponder.malice.text_5": "اكسر §eالعطر القديم§r لاستعادة روحك.",
+  "createbeyondlimits.ponder.malice.text_6": "تم استرجاع روحك و§aربطها§r بالمصدر الجديد.",
+  "createbeyondlimits.ponder.malice.text_7": "لا يزال التعارض قائمًا بسبب الارتباط الجديد.",
+
+  "createbeyondlimits.ponder.bastion.header": "درع الحصن",
+  "createbeyondlimits.ponder.bastion.text_1": "§6تم ربط روحك!§r أصبح المدى يشمل الجحيم بالكامل.",
+  "createbeyondlimits.ponder.bastion.text_2": "التأثيرات النشطة:\n- السرعة والحظ\n- البيغلنز مسالمون\n- هجمات البروت أضعف",
+  "createbeyondlimits.ponder.bastion.text_3": "§cتعارض!§r لا يمكنك الارتباط بعطرين بنفس الوقت.",
+  "createbeyondlimits.ponder.bastion.text_4": "أي محاولة جديدة ستسبب §42 ضرر§r.",
+  "createbeyondlimits.ponder.bastion.text_5": "حطم §eالمصدر النشط§r أولًا.",
+  "createbeyondlimits.ponder.bastion.text_6": "تم §aربط§r عطر الحصن بنجاح.",
+  "createbeyondlimits.ponder.bastion.text_7": "المصادر الأخرى ستستمر في §cتحذيرك§r طالما هذا الرابط نشط.",
+
+  "createbeyondlimits.ponder.anchor_ritual.header": "طقس المرساة المتعاظمة",
+  "createbeyondlimits.ponder.anchor_ritual.text_1": "ضع المرساة في منتصف المنصة.",
+  "createbeyondlimits.ponder.anchor_ritual.text_2": "أحطها بدائرة من نار الأرواح.",
+  "createbeyondlimits.ponder.anchor_ritual.text_3": "ضع عطرين مختلفين في الزوايا المتقابلة.",
+  "createbeyondlimits.ponder.anchor_ritual.text_4": "ضع أغلفة العطور الفارغة في الزوايا الأخرى.",
+  "createbeyondlimits.ponder.anchor_ritual.text_5": "اضغط بزر الفأرة الأيمن للبدء. تستمر الطقوس 5 دقائق.",
+  "createbeyondlimits.ponder.anchor_ritual.text_6": "تحذير: الاقتراب من الطقوس أثناء نشاطها يدفع الكائنات بعيدًا ويمنح تأثير الذبول.",
+  "createbeyondlimits.ponder.anchor_ritual.text_7": "ستتحول المرساة إلى مرساة متعاظمة.",
+  "createbeyondlimits.ponder.anchor_ritual.text_8": "تأثيرات المرساة المتعاظمة:\n-§9 مقاومة II\n-§a تجدد II\n-§6 تنقل عبر الحمم\n-§e الغاست يصبح مسالمًا\n-§d مناعة ضد الذبول",
+
+  "createbeyondlimits.ponder.aroma_disperser.header": "إعداد ناشر العطور",
+  "createbeyondlimits.ponder.aroma_disperser": "ناشر العطور",
+  "createbeyondlimits.ponder.aroma_disperser.text_1": "يستخدم ناشر العطور الطاقة الدورانية لنشر تأثيرات الجرعات عبر الهواء.",
+  "createbeyondlimits.ponder.aroma_disperser.text_2": "ضع العناصر في الفتحات الجانبية لتعمل كمرشح لسحب الجرعات.",
+  "createbeyondlimits.ponder.aroma_disperser.text_3": "عند 16 دورة/دقيقة يصبح المدى 8 بلوكات، وعند 256 يصل إلى 128 بلوكًا.",
+  "createbeyondlimits.ponder.aroma_disperser.text_4": "عند 16 دورة/دقيقة يستهلك 64 SU، وعند 256 يستهلك 1032!",
+  "createbeyondlimits.ponder.aroma_disperser.text_5": "السرعة المثالية: 64 دورة/دقيقة",
+
+  "createbeyondlimits.sprinkler.goggles.header": "   إحصائيات المرش",
+  "createbeyondlimits.sprinkler.goggles.fluid": "السائل الحالي",
+  "createbeyondlimits.sprinkler.goggles.empty": "الخزان فارغ",
+  "createbeyondlimits.sprinkler.goggles.range": "مدى الرش",
+
+  "Icon": "مود",
+
+  "item.createbeyondlimits.beyond_limits": "Beyond Limits (تصحيح)",
+  "creativetab.beyond_limits_tab": "Beyond Limits",
+
+  "item.createbeyondlimits.nether_star_fragment": "شظية نجم الجحيم",
+  "item.createbeyondlimits.unstable_quartz": "كوارتز غير مستقر",
+  "item.createbeyondlimits.drained_nether_star_fragment": "شظية نجم جحيم مستنزفة",
+  "item.createbeyondlimits.incomplete_forged_netherite": "نيذرايت مطروق غير مكتمل",
+  "item.createbeyondlimits.pressure_core": "النواة المضغوطة",
+  "item.createbeyondlimits.incomplete_copper_piece": "قطعة نحاس غير مكتملة",
+  "item.createbeyondlimits.fabricated_elytra_piece": "جناح إليترا مصنع",
+  "item.createbeyondlimits.wing": "جناح",
+
+  "item.createbeyondlimits.totem_regen": "تميمة التجدد",
+  "item.createbeyondlimits.totem_strength": "تميمة القوة",
+  "item.createbeyondlimits.totem_speed": "تميمة السرعة",
+
+  "item.createbeyondlimits.azure_hush": "الهمس الأزرق",
+  "item.createbeyondlimits.golden_lilt": "اللحن الذهبي",
+  "item.createbeyondlimits.crimson_murmur": "الهمسة القرمزية",
+  "item.createbeyondlimits.silver_whisper": "الوشوشة الفضية",
+  "item.createbeyondlimits.violet_echo": "الصدى البنفسجي",
+  "item.createbeyondlimits.emerald_breath": "النفس الزمردي",
+  "item.createbeyondlimits.shadow_bloom": "تفتح الظلال",
+  "item.createbeyondlimits.opaline_veil": "الحجاب الأوبالي",
+
+  "item.createbeyondlimits.azure_hush_petal": "بتلة الهمس الأزرق",
+  "item.createbeyondlimits.golden_lilt_petal": "بتلة اللحن الذهبي",
+  "item.createbeyondlimits.crimson_murmur_petal": "بتلة الهمسة القرمزية",
+  "item.createbeyondlimits.silver_whisper_petal": "بتلة الوشوشة الفضية",
+  "item.createbeyondlimits.violet_echo_petal": "بتلة الصدى البنفسجي",
+  "item.createbeyondlimits.emerald_breath_petal": "بتلة النفس الزمردي",
+  "item.createbeyondlimits.shadow_bloom_petal": "بتلة تفتح الظلال",
+  "item.createbeyondlimits.opaline_veil_petal": "بتلة الحجاب الأوبالي",
+
+  "item.createbeyondlimits.raw_phosphate": "فوسفات خام",
+  "item.createbeyondlimits.superphosphate": "فوسفات فائق",
+
+  "item.createbeyondlimits.sunflower_seed": "بذور دوار الشمس",
+  "item.createbeyondlimits.sunflower_kernal": "لب دوار الشمس",
+
+  "item.createbeyondlimits.cheese_slice": "شريحة جبن",
+  "item.createbeyondlimits.blue_cheese_slice": "شريحة جبن أزرق",
+  "item.createbeyondlimits.parmesan_slice": "شريحة بارميزان",
+
+  "item.createbeyondlimits.rosemary": "إكليل الجبل",
+
+  "item.createbeyondlimits.sheeted_base": "لوح العطر",
+  "item.createbeyondlimits.sheeted_pillar": "عمود العطر",
+
+  "block.createbeyondlimits.fragrance": "غلاف عطر فارغ",
+  "block.createbeyondlimits.anchor": "المرساة الطقسية",
+  "block.createbeyondlimits.supercharged_aroma": "المحراب المتوهج",
+
+  "block.createbeyondlimits.aroma_speed_1": "عبير الرياح",
+  "block.createbeyondlimits.aroma_speed_2": "عبير العاصفة",
+
+  "block.createbeyondlimits.aroma_regen_1": "عبير الإزهار",
+  "block.createbeyondlimits.aroma_regen_2": "عبير الحياة الربيعية",
+
+  "block.createbeyondlimits.aroma_strength_1": "عبير النبض الحديدي",
+  "block.createbeyondlimits.aroma_strength_2": "عبير دم العمالقة",
+
+  "block.createbeyondlimits.reverie_altar": "مذبح الأحلام",
+
+  "block.createbeyondlimits.phosphate_ore": "خام الفوسفات",
+  "block.createbeyondlimits.deepslate_phosphate_ore": "خام فوسفات الأردواز العميق",
+
+  "block.createbeyondlimits.blue_cheese_block": "كتلة جبن أزرق",
+  "block.createbeyondlimits.cheese_block": "كتلة جبن",
+  "block.createbeyondlimits.parmesan_cheese_block": "كتلة بارميزان",
+
+  "block.createbeyondlimits.domestic_sunflower": "دوار شمس مستأنس",
+  "block.createbeyondlimits.rosemary": "نبتة إكليل الجبل",
+  "block.minecraft.sunflower": "دوار الشمس البري",
+
+  "block.createbeyondlimits.fragrance_cinder": "عبير الجمر",
+  "block.createbeyondlimits.fragrance_malice": "عبير الضغينة",
+  "block.createbeyondlimits.fragrance_bastion": "عبير الحصن",
+
+  "block.createbeyondlimits.intensified_anchor": "المرساة المتعاظمة",
+
+  "effect.createbeyondlimits.blessed": "مبارك",
+
+  "block.createbeyondlimits.aroma_disperser": "ناشر العطور الميكانيكي",
+  "item.createbeyondlimits.incomplete_disperser": "ناشر غير مكتمل",
+
+  "death.attack.pressure_core": "%1$s احترق بحرارة النواة",
+  "death.attack.pressure_core.player": "%1$s احترق بحرارة النواة أثناء قتاله مع %2$s",
+
+  "creativetab.beyond_limits.kinetic": "الآلات",
+  "creativetab.beyond_limits.dystheism": "الضغينة",
+  "creativetab.beyond_limits.nature": "الطبيعة",
+  "creativetab.beyond_limits.cheese": "الجبن",
+  "creativetab.beyond_limits.totem": "التمائم",
+  "creativetab.beyond_limits.ingredient": "المكونات"
+}

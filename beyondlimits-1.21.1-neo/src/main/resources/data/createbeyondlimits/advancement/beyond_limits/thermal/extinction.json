@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:bucket" },
+    "title": { "text": "Scorched Earth", "type": "text", "color": "red" },
+    "description": { "text": "Drink a lava pool completely dry — leave nothing behind but holes and silence", "type": "text", "color": "white" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/tapped",
+  "criteria": {
+    "extinction": {
+      "trigger": "createbeyondlimits:thermal_extinction"
+    }
+  },
+  "requirements": [ [ "extinction" ] ]
+}

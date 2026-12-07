@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SPS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "createbeyondlimits:galvanized_iron_sheet"
+    },
+    "P": {
+      "item": "createbeyondlimits:thermal_pipe"
+    }
+  },
+  "result": {
+    "id": "createbeyondlimits:thermal_siphon_drain",
+    "count": 1
+  }
+}

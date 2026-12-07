@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "facing=north": { "model": "createbeyondlimits:block/thermal_siphon_drain/north" },
+    "facing=south": { "model": "createbeyondlimits:block/thermal_siphon_drain/north", "y": 180 },
+    "facing=west":  { "model": "createbeyondlimits:block/thermal_siphon_drain/north", "y": 270 },
+    "facing=east":  { "model": "createbeyondlimits:block/thermal_siphon_drain/north", "y": 90 },
+    "facing=up":    { "model": "createbeyondlimits:block/thermal_siphon_drain/north", "x": 270 }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:water_bucket" },
+    "title": { "text": "Self-Sustaining", "color": "aqua" },
+    "description": { "text": "Hydrate your farmland using a Sprinkler", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/kinetic/complexity",
+  "criteria": {
+    "hydrated": {
+      "trigger": "createbeyondlimits:sprinkler_hydration"
+    }
+  },
+  "requirements": [ [ "hydrated" ] ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "SPS",
+    "SRS"
+  ],
+  "key": {
+    "C": {
+      "item": "create:copper_sheet"
+    },
+    "S": {
+      "item": "createbeyondlimits:galvanized_iron_sheet"
+    },
+    "P": {
+      "item": "createbeyondlimits:thermal_pipe"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "createbeyondlimits:thermal_conductor",
+    "count": 1
+  }
+}

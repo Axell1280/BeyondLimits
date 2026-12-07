@@ -1,0 +1,15 @@
+{
+  "passes": [
+    {
+      "name": "thermal_bloom",
+      "targets": [
+        "minecraft:main"
+      ],
+      "shader": "createbeyondlimits:thermal_bloom",
+      "draw": [
+        "color1"
+      ],
+      "clear": true
+    }
+  ]
+}

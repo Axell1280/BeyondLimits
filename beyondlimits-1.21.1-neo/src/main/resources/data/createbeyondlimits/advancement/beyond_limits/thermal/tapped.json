@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:lava_bucket" },
+    "title": { "text": "Borrowed Warmth", "type": "text", "color": "gold" },
+    "description": { "text": "Draw lava straight out of the world — it's a big place, it won't notice", "type": "text", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/siphon",
+  "criteria": {
+    "pool_tapped": {
+      "trigger": "createbeyondlimits:thermal_pool_tapped"
+    }
+  },
+  "requirements": [ [ "pool_tapped" ] ]
+}

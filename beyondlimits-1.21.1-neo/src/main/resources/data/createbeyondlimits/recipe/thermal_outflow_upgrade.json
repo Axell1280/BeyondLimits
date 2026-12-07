@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "createbeyondlimits:thermal_siphon_drain"
+    }
+  },
+  "result": {
+    "id": "createbeyondlimits:thermal_outflow",
+    "count": 1
+  }
+}

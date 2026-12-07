@@ -1,0 +1,15 @@
+=== THERMAL SYSTEM BUG FIXES SUMMARY ===
+
+1. ThermalParticles.java - Particle intensity:
+   - Changed spawn count from (2 + intensity * 4) to (1 + intensity * 2)
+   - Result: Lower particle count at all intensity levels
+
+2. ThermalConductorBlockEntity.java - Sound fix:
+   - Changed from COMPARATOR_CLICK (0.3f, 1.2f) to BLOCK_NOTE_BLOCK_PLING (0.2f, 1.1f)
+
+3. ThermalNetworkTraverser.java - Closed-loop detection bug fixed:
+   - Method now only counts closed loops when outflow returns to source position
+   - Removed overly-broad poolFootprint() checks that marked tank branches as loops
+   - Root cause: siphon was "conjuring" fluid indefinitely when pipeline went to tank
+
+=== All fixes verified and ready for in-game testing ===

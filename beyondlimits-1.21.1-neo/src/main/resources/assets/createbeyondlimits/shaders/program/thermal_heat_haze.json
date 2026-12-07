@@ -1,0 +1,11 @@
+{
+  "vertex": "createbeyondlimits:thermal_heat_haze",
+  "fragment": "createbeyondlimits:thermal_heat_haze",
+  "samplers": {
+    "DiffuseSampler0": "color1"
+  },
+  "uniforms": {
+    "uColor": { "type": "vec4", "value": [1.0, 0.5, 0.2, 0.45] },
+    "uIntensity": { "type": "float", "value": [1.5] }
+  }
+}

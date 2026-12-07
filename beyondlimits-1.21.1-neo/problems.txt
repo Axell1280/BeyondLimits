@@ -1,0 +1,26 @@
+Refrence: E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\run\screenshots\2026-10-30_19.41.22.png
+
+The screenshot has the setup on how the thermal system is set with 2 outflows and this setup has the glitch
+currently there are 2 outflows :
+Outflow1 (o1 for short) is connected to the lava pool
+Outflow2 (o2) is connected to a tank
+
+this pipeline has 2 outflows active at the same time
+the siphon shows that the pipeline is an infinite loop and that is wrong
+since the siphon is thinking its a loop the tank is getting filled indefinitely by o2 while o1 is making the siphon think the system is a loop
+
+so the fix is technicly simple to think of but complictaed to implement:
+
+we have 2 Info that will be true or false in this example (just for simplification) and another info wont be true or false
+The siphon needs to gather 2 informations:
+1: the Number of connected outflows (this is the dependency for the other 2 informations)
+
+2: if Number of connected outflows (from the first gathered info) = 1
+and that outflow is connected to the SAME pool of fluid of the siphon
+then the loop is conjuring (infinite)
+else proceed to info 3
+
+3: if Number of connected outflows =/>2
+and both of the outflows connect to the same lava pool of the siphon
+then the loop is conjuring (infinite)
+else the loop is not infinite

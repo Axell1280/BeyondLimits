@@ -7,13 +7,21 @@ import org.slf4j.Logger;
 
 public class CBLPartialModels {
 
-    // Custom partial models for the Aroma Disperser
-    // Note: In newer versions, the path is relative to your block model directory automatically
+
     public static final PartialModel
             AROMA_DISPERSER_COG  = block("aroma/aroma_disperser_cog"),
             AROMA_DISPERSER_AXIS = block("aroma/aroma_disperser_axis"),
-            AROMA_DISPERSER_CORE = block("aroma/aroma_disperser_core");
-
+            AROMA_DISPERSER_CORE = block("aroma/aroma_disperser_core"),
+            SPRINKLER_BASE = block("sprinkler_base"),
+            SPRINKLER_HEAD = block("sprinkler_head"),
+            ROTARY_JOINT_COG = block("rotary_joint_cog"),
+            ROTARY_JOINT_CASING= block("rotary_joint_casing"),
+            ROTARY_UNION_CASING_NORTH = block("rotary_union/casing_north"),
+            ROTARY_UNION_CASING_EAST  = block("rotary_union/casing_east"),
+            ROTARY_UNION_CASING_SOUTH = block("rotary_union/casing_south"),
+            ROTARY_UNION_CASING_WEST  = block("rotary_union/casing_west"),
+            ROTARY_UNION_SHAFT_V = block("rotary_joint_varients/2_shaft_sidesdown/rotary_joint_shaft_v"),
+            ROTARY_UNION_SHAFT_H = block("rotary_joint_varients/2_shaft_sidesdown/rotary_joint_shaft_h");
     /**
      * Call this inside your client setup event class (e.g., your FMLClientSetupEvent)
      * to force class loading and proper registration during the baking phase.

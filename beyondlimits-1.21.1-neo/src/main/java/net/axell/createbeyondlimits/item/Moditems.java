@@ -87,6 +87,14 @@ public class Moditems {
                     .stacksTo(16)
                     .rarity(Rarity.UNCOMMON)
             ));
+    public static final DeferredItem<Item> GALVANIZED_IRON_ALLOY = ITEMS.register("galvanized_iron_alloy",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            ));
+    public static final DeferredItem<Item> GALVANIZED_IRON_SHEET = ITEMS.register("galvanized_iron_sheet",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            ));
 
     public static final DeferredItem<Item> FABRICATED_ELYTRA_PIECE = ITEMS.register("fabricated_elytra_piece",
             () -> new Item(new Item.Properties()
@@ -137,6 +145,19 @@ public class Moditems {
             () -> new Item(new Item.Properties()));
 
     // --- Block Items ---
+
+    public static final DeferredItem<Item> THERMAL_PIPE_ITEM = ITEMS.register("thermal_pipe",
+            () -> new BlockItem(ModBlocks.THERMAL_PIPE.get(), new Item.Properties()));
+
+    public static final DeferredItem<Item> THERMAL_SIPHON_DRAIN_ITEM = ITEMS.register("thermal_siphon_drain",
+            () -> new BlockItem(ModBlocks.THERMAL_SIPHON_DRAIN.get(), new Item.Properties()));
+
+    public static final DeferredItem<Item> THERMAL_CONDUCTOR_ITEM = ITEMS.register("thermal_conductor",
+            () -> new BlockItem(ModBlocks.THERMAL_CONDUCTOR.get(), new Item.Properties()));
+
+    public static final DeferredItem<Item> THERMAL_OUTFLOW_ITEM = ITEMS.register("thermal_outflow",
+            () -> new BlockItem(ModBlocks.THERMAL_OUTFLOW.get(), new Item.Properties()));
+
     public static final DeferredItem<Item> BASE_FRAGRANCE_ITEM = ITEMS.register("fragrance",
             () -> new BlockItem(ModBlocks.BASE_FRAGRANCE.get(), new Item.Properties()));
 
@@ -149,16 +170,25 @@ public class Moditems {
     public static final DeferredItem<Item> RAW_PHOSPHATE = ITEMS.register("raw_phosphate",
             () -> new Item(new Item.Properties().stacksTo(64)));
 
-    public static final DeferredItem<Item> PHOSPHATE_ORE = ITEMS.register("phosphate_ore",
+    public static final DeferredItem<BlockItem> PHOSPHATE_ORE = ITEMS.register("phosphate_ore",
             () -> new BlockItem(ModBlocks.PHOSPHATE_ORE.get(), new Item.Properties().stacksTo(64)));
 
     public static final DeferredItem<Item> INCOMPLETE_DISPERSER = ITEMS.register("incomplete_disperser",
             () -> new Item(new Item.Properties().stacksTo(1)));
 
-    public static final DeferredItem<Item> AROMA_DISPERSER_ITEM = ITEMS.register("aroma_disperser",
+    public static final DeferredItem<BlockItem> AROMA_DISPERSER_ITEM = ITEMS.register("aroma_disperser",
             () -> new BlockItem(ModBlocks.AROMA_DISPERSER_BLOCK.get(), new Item.Properties().stacksTo(64)));
 
-    public static final DeferredItem<Item> DEEPSLATE_PHOSPHATE_ORE = ITEMS.register("deepslate_phosphate_ore",
+    public static final DeferredItem<BlockItem> SPRINKLER = ITEMS.register("sprinkler",
+            () -> new BlockItem(ModBlocks.SPRINKLER_BLOCK.get(), new Item.Properties()));
+
+    public static final DeferredItem<BlockItem> ROTARY_ITEM = ITEMS.register("rotary_joint",
+            () -> new BlockItem(ModBlocks.ROTARY_JOINT.get(), new Item.Properties()));
+
+    public static final DeferredItem<BlockItem> ROTARY_UNION_ITEM = ITEMS.register("rotary_union",
+            () -> new BlockItem(ModBlocks.ROTARY_UNION.get(), new Item.Properties()));
+
+    public static final DeferredItem<BlockItem> DEEPSLATE_PHOSPHATE_ORE = ITEMS.register("deepslate_phosphate_ore",
             () -> new BlockItem(ModBlocks.DEEPSLATE_PHOSPHATE_ORE.get(), new Item.Properties().stacksTo(64)));
 
     public static final DeferredItem<Item> BLUE_CHEESE_BLOCK_ITEM = ITEMS.register("blue_cheese_block",

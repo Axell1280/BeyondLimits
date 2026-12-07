@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "create:fluid_pipe"
+    },
+    "title": {
+      "text": "Complexity",
+      "type": "text",
+      "color": "gold"
+    },
+    "description": {
+      "text": "Use either A Mechanical Rotary Joint or Mechanical Rotary Union to provide both rotational power and fluid to a Sprinkler",
+      "type": "text",
+      "color": "white"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "createbeyondlimits:beyond_limits/root",
+  "criteria": {
+    "has_connection": {
+      "trigger": "createbeyondlimits:sprinkler_connected"
+    }
+  },
+  "requirements": [
+    [
+      "has_connection"
+    ]
+  ]
+}

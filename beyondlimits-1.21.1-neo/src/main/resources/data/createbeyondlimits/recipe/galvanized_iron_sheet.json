@@ -1,0 +1,14 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "createbeyondlimits:galvanized_iron_alloy"
+    }
+  ],
+  "results": [
+    {
+      "id": "createbeyondlimits:galvanized_iron_sheet",
+      "count": 2
+    }
+  ]
+}

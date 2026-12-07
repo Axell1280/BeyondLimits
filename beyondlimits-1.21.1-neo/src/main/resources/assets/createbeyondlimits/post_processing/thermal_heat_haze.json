@@ -1,0 +1,25 @@
+{
+  "type": "veil:composite",
+  "stages": [
+    {
+      "type": "veil:blit",
+      "target": "post",
+      "shader": "createbeyondlimits:thermal_heat_haze",
+      "uniforms": {
+        "uColor": [1.0, 0.6, 0.1, 0.35],
+        "uIntensity": 1.5
+      }
+    },
+    {
+      "type": "veil:depth",
+      "target": "post",
+      "strength": 0.25,
+      "falloff": 0.7
+    },
+    {
+      "type": "veil:copy",
+      "source": "post",
+      "target": "main"
+    }
+  ]
+}

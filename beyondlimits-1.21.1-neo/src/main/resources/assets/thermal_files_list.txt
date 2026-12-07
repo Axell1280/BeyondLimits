@@ -1,0 +1,864 @@
+================================================================================
+THERMAL FILES LIST - All files containing "thermal" in createbeyondlimits assets
+================================================================================
+
+========================================
+BLOCKSTATES (4 files)
+========================================
+
+--- blockstates/thermal_conductor.json ---
+{
+  "multipart": [
+    {
+      "when": { "facing": "north" },
+      "apply": { "model": "createbeyondlimits:block/thermal_conductor/north" }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": { "model": "createbeyondlimits:block/thermal_conductor/east" }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": { "model": "createbeyondlimits:block/thermal_conductor/south" }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": { "model": "createbeyondlimits:block/thermal_conductor/west" }
+    }
+  ]
+}
+
+--- blockstates/thermal_outflow.json ---
+{
+  "multipart": [
+    {
+      "when": { "facing": "north" },
+      "apply": { "model": "createbeyondlimits:block/thermal_outflow/north" }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": { "model": "createbeyondlimits:block/thermal_outflow/east" }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": { "model": "createbeyondlimits:block/thermal_outflow/south" }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": { "model": "createbeyondlimits:block/thermal_outflow/west" }
+    },
+    {
+      "when": { "facing": "up_facing_down" },
+      "apply": { "model": "createbeyondlimits:block/thermal_outflow/up_f_down" }
+    }
+  ]
+}
+
+--- blockstates/thermal_pipe.json ---
+{
+  "multipart": [
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/lu_x" },
+      "when": { "down": "false", "north": "false", "south": "true", "up": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ru_x" },
+      "when": { "down": "false", "north": "true", "south": "false", "up": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ld_x" },
+      "when": { "down": "true", "north": "false", "south": "true", "up": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/rd_x" },
+      "when": { "down": "true", "north": "true", "south": "false", "up": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ud_x" },
+      "when": { "down": "true", "north": "false", "south": "false", "up": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/u_x" },
+      "when": { "down": "false", "north": "false", "south": "false", "up": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/d_x" },
+      "when": { "down": "true", "north": "false", "south": "false", "up": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/lr_x" },
+      "when": { "down": "false", "north": "true", "south": "true", "up": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/l_x" },
+      "when": { "down": "false", "north": "false", "south": "true", "up": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/r_x" },
+      "when": { "down": "false", "north": "true", "south": "false", "up": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/lu_y" },
+      "when": { "east": "true", "north": "false", "south": "true", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ru_y" },
+      "when": { "east": "false", "north": "false", "south": "true", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ld_y" },
+      "when": { "east": "true", "north": "true", "south": "false", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/rd_y" },
+      "when": { "east": "false", "north": "true", "south": "false", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ud_y" },
+      "when": { "east": "false", "north": "true", "south": "true", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/u_y" },
+      "when": { "east": "false", "north": "false", "south": "true", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/d_y" },
+      "when": { "east": "false", "north": "true", "south": "false", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/lr_y" },
+      "when": { "east": "true", "north": "false", "south": "false", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/l_y" },
+      "when": { "east": "true", "north": "false", "south": "false", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/r_y" },
+      "when": { "east": "false", "north": "false", "south": "false", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/lu_z" },
+      "when": { "down": "false", "east": "true", "up": "true", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ru_z" },
+      "when": { "down": "false", "east": "false", "up": "true", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ld_z" },
+      "when": { "down": "true", "east": "true", "up": "false", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/rd_z" },
+      "when": { "down": "true", "east": "false", "up": "false", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/ud_z" },
+      "when": { "down": "true", "east": "false", "up": "true", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/u_z" },
+      "when": { "down": "false", "east": "false", "up": "true", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/d_z" },
+      "when": { "down": "true", "east": "false", "up": "false", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/lr_z" },
+      "when": { "down": "false", "east": "true", "up": "false", "west": "true" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/l_z" },
+      "when": { "down": "false", "east": "true", "up": "false", "west": "false" }
+    },
+    {
+      "apply": { "model": "createbeyondlimits:block/thermal_pipe/r_z" },
+      "when": { "down": "false", "east": "false", "up": "false", "west": "true" }
+    }
+  ]
+}
+
+--- blockstates/thermal_siphon_drain.json ---
+{
+  "multipart": [
+    {
+      "when": { "facing": "north" },
+      "apply": { "model": "createbeyondlimits:block/thermal_siphon_drain/north" }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": { "model": "createbeyondlimits:block/thermal_siphon_drain/east" }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": { "model": "createbeyondlimits:block/thermal_siphon_drain/south" }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": { "model": "createbeyondlimits:block/thermal_siphon_drain/west" }
+    },
+    {
+      "when": { "facing": "down_facing_up" },
+      "apply": { "model": "createbeyondlimits:block/thermal_siphon_drain/down_f_up" }
+    }
+  ]
+}
+
+========================================
+ITEM MODELS (1 file)
+========================================
+
+--- models/item/thermal_pipe.json ---
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "createbeyondlimits\\block\\thermal_pipe\\item"
+}
+
+========================================
+TEXTURES (5 files - PNG, not included as code)
+========================================
+
+- textures/block/thermal_pipes.png
+- textures/block/thermal_pipes_connected.png
+- textures/block/thermal_outflow.png
+- textures/block/thermal_conductor_1.png
+- textures/block/thermal_conductor_2.png
+
+========================================
+LANG (thermal entries in en_us.json)
+========================================
+
+--- lang/en_us.json (thermal entries) ---
+  "block.createbeyondlimits.thermal_pipe": "Thermal Pipe",
+  "block.createbeyondlimits.thermal_conductor": "Thermal Conductor",
+  "block.createbeyondlimits.thermal_outflow": "Thermal Outflow",
+  "block.createbeyondlimits.thermal_siphon_drain": "Thermal Siphon Drain",
+
+========================================
+MODELS - thermal_conductor (5 files)
+========================================
+
+--- models/block/thermal_conductor/north.json ---
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes",
+		"1": "createbeyondlimits:block/sprinkler/pipes",
+		"2": "createbeyondlimits:block/thermal_conductor_1",
+		"3": "createbeyondlimits:block/thermal_conductor_2",
+		"particle": "createbeyondlimits:block/thermal_conductor_2"
+	},
+	"elements": [
+		{
+			"from": [1, 2, 1],
+			"to": [15, 14, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 2, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#missing"},
+				"down": {"uv": [1, 1, 15, 15], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 14, 0],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 14, 0]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"up": {"uv": [1, 11, 6, 16], "texture": "#1"},
+				"down": {"uv": [13, 8, 16, 11], "texture": "#1"}
+			}
+		},
+		{
+			"from": [14, 3, 3],
+			"to": [16, 13, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 3, 3],
+			"to": [2, 13, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 180, "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 2, 16],
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [1, 11, 6, 16], "texture": "#0"},
+				"down": {"uv": [1, 11, 6, 16], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"firstperson_righthand": { "rotation": [0, 45, 0], "scale": [0.4, 0.4, 0.4] },
+		"firstperson_lefthand": { "rotation": [0, -135, 0], "scale": [0.4, 0.4, 0.4] },
+		"ground": { "translation": [0, 3, 0], "scale": [0.25, 0.25, 0.25] },
+		"gui": { "rotation": [30, -135, 0], "scale": [0.625, 0.625, 0.625] },
+		"fixed": { "scale": [0.5, 0.5, 0.5] }
+	},
+	"groups": [0, 1, { "name": "group", "origin": [8, 6, 15], "scope": 0, "color": 0, "children": [2, 3] }, 4]
+}
+
+--- models/block/thermal_conductor/east.json ---
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes",
+		"1": "createbeyondlimits:block/sprinkler/pipes",
+		"2": "createbeyondlimits:block/thermal_conductor_1",
+		"3": "createbeyondlimits:block/thermal_conductor_2",
+		"particle": "createbeyondlimits:block/thermal_conductor_2"
+	},
+	"elements": [
+		{
+			"from": [1, 2, 1],
+			"to": [15, 14, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"up": {"uv": [1, 1, 15, 15], "rotation": 90, "texture": "#missing"},
+				"down": {"uv": [1, 1, 15, 15], "rotation": 270, "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 14, 0],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"up": {"uv": [1, 11, 6, 16], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [13, 8, 16, 11], "rotation": 270, "texture": "#1"}
+			}
+		},
+		{
+			"from": [3, 3, 14],
+			"to": [13, 13, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 90, "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"}
+			}
+		},
+		{
+			"from": [3, 3, 0],
+			"to": [13, 13, 2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 90, "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 2, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [1, 11, 6, 16], "rotation": 90, "texture": "#0"},
+				"down": {"uv": [1, 11, 6, 16], "rotation": 270, "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"firstperson_righthand": { "rotation": [0, 45, 0], "scale": [0.4, 0.4, 0.4] },
+		"firstperson_lefthand": { "rotation": [0, -135, 0], "scale": [0.4, 0.4, 0.4] },
+		"ground": { "translation": [0, 3, 0], "scale": [0.25, 0.25, 0.25] },
+		"gui": { "rotation": [30, -135, 0], "scale": [0.625, 0.625, 0.625] },
+		"fixed": { "scale": [0.5, 0.5, 0.5] }
+	},
+	"groups": [0, 1, { "name": "group", "origin": [8, 6, 15], "scope": 0, "color": 0, "children": [2, 3] }, 4]
+}
+
+--- models/block/thermal_conductor/south.json ---
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes",
+		"1": "createbeyondlimits:block/sprinkler/pipes",
+		"2": "createbeyondlimits:block/thermal_conductor_1",
+		"3": "createbeyondlimits:block/thermal_conductor_2",
+		"particle": "createbeyondlimits:block/thermal_conductor_2"
+	},
+	"elements": [
+		{
+			"from": [1, 2, 1],
+			"to": [15, 14, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"up": {"uv": [1, 1, 15, 15], "rotation": 180, "texture": "#missing"},
+				"down": {"uv": [1, 1, 15, 15], "rotation": 180, "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 14, 0],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"up": {"uv": [1, 11, 6, 16], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [13, 8, 16, 11], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"from": [0, 3, 3],
+			"to": [2, 13, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [14, 3, 3],
+			"to": [16, 13, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 2, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [1, 11, 6, 16], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [1, 11, 6, 16], "rotation": 180, "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"firstperson_righthand": { "rotation": [0, 45, 0], "scale": [0.4, 0.4, 0.4] },
+		"firstperson_lefthand": { "rotation": [0, -135, 0], "scale": [0.4, 0.4, 0.4] },
+		"ground": { "translation": [0, 3, 0], "scale": [0.25, 0.25, 0.25] },
+		"gui": { "rotation": [30, -135, 0], "scale": [0.625, 0.625, 0.625] },
+		"fixed": { "scale": [0.5, 0.5, 0.5] }
+	},
+	"groups": [0, 1, { "name": "group", "origin": [8, 6, 15], "scope": 0, "color": 0, "children": [2, 3] }, 4]
+}
+
+--- models/block/thermal_conductor/west.json ---
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes",
+		"1": "createbeyondlimits:block/sprinkler/pipes",
+		"2": "createbeyondlimits:block/thermal_conductor_1",
+		"3": "createbeyondlimits:block/thermal_conductor_2",
+		"particle": "createbeyondlimits:block/thermal_conductor_2"
+	},
+	"elements": [
+		{
+			"from": [1, 2, 1],
+			"to": [15, 14, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"up": {"uv": [1, 1, 15, 15], "rotation": 270, "texture": "#missing"},
+				"down": {"uv": [1, 1, 15, 15], "rotation": 90, "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 14, 0],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"up": {"uv": [1, 11, 6, 16], "rotation": 270, "texture": "#1"},
+				"down": {"uv": [13, 8, 16, 11], "rotation": 90, "texture": "#1"}
+			}
+		},
+		{
+			"from": [3, 3, 0],
+			"to": [13, 13, 2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 270, "texture": "#0"}
+			}
+		},
+		{
+			"from": [3, 3, 14],
+			"to": [13, 13, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 270, "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 2, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [1, 11, 6, 16], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [1, 11, 6, 16], "rotation": 90, "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0, 2.5, 0], "scale": [0.375, 0.375, 0.375] },
+		"firstperson_righthand": { "rotation": [0, 45, 0], "scale": [0.4, 0.4, 0.4] },
+		"firstperson_lefthand": { "rotation": [0, -135, 0], "scale": [0.4, 0.4, 0.4] },
+		"ground": { "translation": [0, 3, 0], "scale": [0.25, 0.25, 0.25] },
+		"gui": { "rotation": [30, -135, 0], "scale": [0.625, 0.625, 0.625] },
+		"fixed": { "scale": [0.5, 0.5, 0.5] }
+	},
+	"groups": [0, 1, { "name": "group", "origin": [8, 6, 15], "scope": 0, "color": 0, "children": [2, 3] }, 4]
+}
+
+--- models/block/thermal_conductor/item.json ---
+(Same as north.json - used for item rendering)
+
+========================================
+MODELS - thermal_outflow (6 files)
+========================================
+
+--- models/block/thermal_outflow/north.json ---
+Textures: "createbeyondlimits:block/thermal_outflow"
+Contains 7 elements for the north-facing outflow model with pipe, rim, and decorative wing elements.
+
+--- models/block/thermal_outflow/east.json ---
+Textures: "createbeyondlimits:block/thermal_outflow"
+Rotated version of north for east-facing.
+
+--- models/block/thermal_outflow/south.json ---
+Textures: "createbeyondlimits:block/thermal_outflow"
+Rotated version of north for south-facing.
+
+--- models/block/thermal_outflow/west.json ---
+Textures: "createbeyondlimits:block/thermal_outflow"
+Rotated version of north for west-facing.
+
+--- models/block/thermal_outflow/up_f_down.json ---
+Textures: "createbeyondlimits:block/thermal_outflow"
+Up-facing-down variant.
+
+--- models/block/thermal_outflow/item.json ---
+Textures: "createbeyondlimits:block/thermal_outflow"
+Item rendering model (same as north.json).
+
+========================================
+MODELS - thermal_siphon_drain (6 files)
+========================================
+
+--- models/block/thermal_siphon_drain/north.json ---
+Textures: "createbeyondlimits:block/thermal_pipes"
+Contains 7 elements for the north-facing drain model.
+
+--- models/block/thermal_siphon_drain/east.json ---
+Textures: "createbeyondlimits:block/thermal_pipes"
+Rotated version for east-facing.
+
+--- models/block/thermal_siphon_drain/south.json ---
+Textures: "createbeyondlimits:block/thermal_pipes"
+Rotated version for south-facing.
+
+--- models/block/thermal_siphon_drain/west.json ---
+Textures: "createbeyondlimits:block/thermal_pipes"
+Rotated version for west-facing.
+
+--- models/block/thermal_siphon_drain/down_f_up.json ---
+Textures: "createbeyondlimits:block/thermal_pipes"
+Down-facing-up variant.
+
+--- models/block/thermal_siphon_drain/item.json ---
+Textures: "createbeyondlimits:block/thermal_pipes"
+Item rendering model.
+
+========================================
+MODELS - thermal_pipe (49 files total)
+========================================
+
+--- models/block/thermal_pipe/item.json ---
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"textures": {
+		"1": "createbeyondlimits:block/thermal_pipes",
+		"particle": "block/copper_block"
+	},
+	"elements": [
+		{
+			"from": [4, 4, 0], "to": [12, 12, 16],
+			"faces": {
+				"east": {"uv": [4, 8, 8, 0], "rotation": 90, "texture": "#1"},
+				"west": {"uv": [4, 0, 8, 8], "rotation": 90, "texture": "#1"},
+				"up": {"uv": [4, 8, 8, 0], "texture": "#1"},
+				"down": {"uv": [4, 8, 8, 0], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"from": [3, 3, 0], "to": [13, 13, 2],
+			"faces": {
+				"north": {"uv": [11, 11, 16, 16], "texture": "#1"},
+				"east": {"uv": [10.5, 16, 9.5, 11], "texture": "#1"},
+				"south": {"uv": [11, 11, 16, 16], "texture": "#1"},
+				"west": {"uv": [9.5, 16, 10.5, 11], "texture": "#1"},
+				"up": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [10.5, 11, 9.5, 16], "rotation": 90, "texture": "#1"}
+			}
+		},
+		{
+			"from": [3, 3, 14], "to": [13, 13, 16],
+			"faces": {
+				"north": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [10.5, 16, 9.5, 11], "rotation": 180, "texture": "#1"},
+				"south": {"uv": [11, 11, 16, 16], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [9.5, 16, 10.5, 11], "rotation": 180, "texture": "#1"},
+				"up": {"uv": [10.5, 11, 9.5, 16], "rotation": 90, "texture": "#1"},
+				"down": {"uv": [9.5, 11, 10.5, 16], "rotation": 90, "texture": "#1"}
+			}
+		}
+	],
+	"display": { "fixed": { "rotation": [0, 90, 0], "scale": [0.5, 0.5, 0.5] } }
+}
+
+--- models/block/thermal_pipe/casing.json ---
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes",
+		"particle": "block/copper_block"
+	},
+	"elements": [
+		{
+			"from": [3, 3, 3], "to": [13, 13, 13],
+			"faces": {
+				"north": {"uv": [1, 11, 6, 16], "texture": "#0"},
+				"east": {"uv": [1, 11, 6, 16], "texture": "#0"},
+				"south": {"uv": [1, 11, 6, 16], "texture": "#0"},
+				"west": {"uv": [1, 11, 6, 16], "texture": "#0"},
+				"up": {"uv": [1, 11, 6, 16], "texture": "#0"},
+				"down": {"uv": [1, 11, 6, 16], "texture": "#0"}
+			}
+		}
+	]
+}
+
+--- models/block/thermal_pipe/core_x.json ---
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes_connected",
+		"particle": "block/copper_block"
+	},
+	"elements": [
+		{
+			"name": "core_x",
+			"from": [4, 4, 4], "to": [12, 12, 12],
+			"faces": {
+				"east": {"uv": [12, 8, 16, 12], "texture": "#0"},
+				"west": {"uv": [16, 8, 12, 12], "texture": "#0"}
+			}
+		}
+	]
+}
+
+--- models/block/thermal_pipe/core_y.json ---
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes_connected",
+		"particle": "block/copper_block"
+	},
+	"elements": [
+		{
+			"name": "core_y",
+			"from": [4, 4, 4], "to": [12, 12, 12],
+			"faces": {
+				"up": {"uv": [12, 12, 16, 8], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [12, 8, 16, 12], "rotation": 180, "texture": "#0"}
+			}
+		}
+	]
+}
+
+--- models/block/thermal_pipe/core_z.json ---
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "createbeyondlimits:block/thermal_pipes_connected",
+		"particle": "block/copper_block"
+	},
+	"elements": [
+		{
+			"name": "core_z",
+			"from": [4, 4, 4], "to": [12, 12, 12],
+			"faces": {
+				"north": {"uv": [12, 8, 16, 12], "texture": "#0"},
+				"south": {"uv": [16, 8, 12, 12], "texture": "#0"}
+			}
+		}
+	]
+}
+
+--- models/block/thermal_pipe/window.json ---
+{
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"textures": {
+		"0": "create:block/glass_fluid_pipe",
+		"particle": "block/copper_block"
+	},
+	"elements": [
+		{ "name": "Outer", "from": [4, 0, 4], "to": [12, 16, 12] },
+		{ "name": "Inner", "from": [4.1, 0, 11.9], "to": [11.9, 16, 4.1] },
+		{ "from": [10, 0, 4], "to": [6, 16, 12] },
+		{ "from": [4, 0, 10], "to": [12, 16, 6] }
+	]
+}
+
+--- Directional pipe models (parent: create:block/fluid_pipe/core_x/y/z) ---
+These override UV coordinates only for different connection states:
+
+u_x.json, u_y.json, u_z.json
+d_x.json, d_y.json, d_z.json
+l_x.json, l_y.json, l_z.json
+r_x.json, r_y.json, r_z.json
+lr_x.json, lr_y.json, lr_z.json
+ud_x.json, ud_y.json, ud_z.json
+lu_x.json, lu_y.json, lu_z.json
+ld_x.json, ld_y.json, ld_z.json
+ru_x.json, ru_y.json, ru_z.json
+rd_x.json, rd_y.json, rd_z.json
+
+--- Connection models (texture: createbeyondlimits:block/thermal_pipes) ---
+connection/down.json
+connection/east.json
+connection/north.json
+connection/south.json
+connection/up.json
+connection/west.json
+
+--- Rim models (texture: createbeyondlimits:block/thermal_pipes) ---
+rim/down.json
+rim/east.json
+rim/north.json
+rim/south.json
+rim/up.json
+rim/west.json
+
+--- Rim Connector models (texture: createbeyondlimits:block/thermal_pipes) ---
+rim_connector/down.json
+rim_connector/east.json
+rim_connector/north.json
+rim_connector/south.json
+rim_connector/up.json
+rim_connector/west.json
+
+--- Drain models (texture: createbeyondlimits:block/thermal_pipes) ---
+drain/down.json
+drain/east.json
+drain/north.json
+drain/south.json
+drain/up.json
+drain/west.json
+
+========================================
+SUMMARY
+========================================
+Total files with "thermal": 66
+  - Blockstates: 4
+  - Item models: 1 (the other 3 are comming soon)
+  - Textures: 5 (PNG)
+  - Block models: 56
+    - thermal_conductor: 5
+    - thermal_outflow: 6
+    - thermal_siphon_drain: 6
+    - thermal_pipe: 39
+  - Lang entries: 4

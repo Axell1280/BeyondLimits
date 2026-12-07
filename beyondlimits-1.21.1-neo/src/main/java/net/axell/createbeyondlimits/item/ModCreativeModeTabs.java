@@ -13,6 +13,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -41,6 +42,13 @@ public class ModCreativeModeTabs {
                     .displayItems((params, output) -> {
                         // Kinetic
                         output.accept(ModBlocks.AROMA_DISPERSER_BLOCK.get().asItem());
+                        output.accept(ModBlocks.SPRINKLER_BLOCK.get().asItem());
+                        output.accept(ModBlocks.ROTARY_JOINT.get().asItem());
+                        output.accept(ModBlocks.ROTARY_UNION.get().asItem());
+                        output.accept(ModBlocks.THERMAL_PIPE.get().asItem());
+                        output.accept(ModBlocks.THERMAL_SIPHON_DRAIN.get().asItem());
+                        output.accept(ModBlocks.THERMAL_OUTFLOW.get().asItem());
+                        output.accept(ModBlocks.THERMAL_CONDUCTOR.get().asItem());
                         // Dystheism
                         output.accept(Moditems.FRAGRANCE_CINDER.get());
                         output.accept(Moditems.FRAGRANCE_BASTION.get());
@@ -67,6 +75,8 @@ public class ModCreativeModeTabs {
                         output.accept(Moditems.TOTEM_REGEN.get());
                         output.accept(Moditems.TOTEM_STRENGTH.get());
                         // Ingredients
+                        output.accept(Moditems.GALVANIZED_IRON_ALLOY.get());
+                        output.accept(Moditems.GALVANIZED_IRON_SHEET.get());
                         output.accept(Moditems.NETHER_STAR_FRAGMENT.get());
                         output.accept(Moditems.DRAINED_NETHER_STAR_FRAGMENT.get());
                         output.accept(Moditems.UNSTABLE_QUARTZ.get());
@@ -93,6 +103,13 @@ public class ModCreativeModeTabs {
                     0xFFFFFF,
                     ConglomerateOfItems.create()
                             .add(ModBlocks.AROMA_DISPERSER_BLOCK.get())
+                            .add(ModBlocks.SPRINKLER_BLOCK.get())
+                            .add(ModBlocks.ROTARY_JOINT.get())
+                            .add(ModBlocks.ROTARY_UNION.get())
+                            .add(ModBlocks.THERMAL_SIPHON_DRAIN.get())
+                            .add(ModBlocks.THERMAL_PIPE.get())
+                            .add(ModBlocks.THERMAL_CONDUCTOR.get())
+                            .add(ModBlocks.THERMAL_OUTFLOW.get())
             ));
 
             FancyTabSections.addSection(BEYOND_LIMITS_TAB_RL, SectionTextured.of(
@@ -149,6 +166,8 @@ public class ModCreativeModeTabs {
                     Component.translatable("creativetab.beyond_limits.ingredient"),
                     0xFFFFFF,
                     ConglomerateOfItems.create()
+                            .add(Moditems.GALVANIZED_IRON_ALLOY)
+                            .add(Moditems.GALVANIZED_IRON_SHEET)
                             .add(Moditems.NETHER_STAR_FRAGMENT)
                             .add(Moditems.DRAINED_NETHER_STAR_FRAGMENT)
                             .add(Moditems.PRESSURE_CORE)
@@ -156,6 +175,7 @@ public class ModCreativeModeTabs {
                             .add(Moditems.WING)
                             .add(Moditems.SHEETED_BASE)
                             .add(Moditems.SHEETED_PILLAR)
+
             ));
 
             TabLayout.build();

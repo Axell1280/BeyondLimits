@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "createbeyondlimits:thermal_pipe" },
+    "title": { "text": "Branch Manager", "type": "text", "color": "gold" },
+    "description": { "text": "Split one stream into two branches and keep them both fed", "type": "text", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/full_flow",
+  "criteria": {
+    "parallel_split": {
+      "trigger": "createbeyondlimits:thermal_parallel_split"
+    }
+  },
+  "requirements": [ [ "parallel_split" ] ]
+}

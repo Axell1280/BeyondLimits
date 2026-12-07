@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "createbeyondlimits:thermal_siphon_drain" },
+    "title": { "text": "Heat, Meet Machine", "type": "text", "color": "gold" },
+    "description": { "text": "Rest a Thermal Siphon Drain against a lava pool and watch the flow meter wake up", "type": "text", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/root",
+  "criteria": {
+    "first_flow": {
+      "trigger": "createbeyondlimits:thermal_first_flow"
+    }
+  },
+  "requirements": [ [ "first_flow" ] ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "veil:composite",
+  "stages": [
+    {
+      "type": "veil:blit",
+      "target": "post",
+      "shader": "createbeyondlimits:thermal_bloom",
+      "uniforms": {
+        "uColor": [1.0, 0.5, 0.2, 0.45],
+        "uIntensity": 2.0
+      }
+    },
+    {
+      "type": "veil:copy",
+      "source": "post",
+      "target": "main"
+    }
+  ]
+}

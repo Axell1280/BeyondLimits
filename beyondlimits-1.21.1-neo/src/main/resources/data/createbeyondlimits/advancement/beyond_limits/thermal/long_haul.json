@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:rail" },
+    "title": { "text": "Line Loss", "type": "text", "color": "green" },
+    "description": { "text": "Push heat through five Conductors in a row and count the toll at every hop", "type": "text", "color": "white" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/thermal/convergence",
+  "criteria": {
+    "long_haul": {
+      "trigger": "createbeyondlimits:thermal_long_haul"
+    }
+  },
+  "requirements": [ [ "long_haul" ] ]
+}

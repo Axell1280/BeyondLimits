@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "   ",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "createbeyondlimits:galvanized_iron_sheet"
+    }
+  },
+  "result": {
+    "id": "createbeyondlimits:thermal_pipe",
+    "count": 4
+  }
+}

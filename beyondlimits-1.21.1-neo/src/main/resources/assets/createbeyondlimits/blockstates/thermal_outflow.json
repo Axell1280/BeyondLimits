@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "createbeyondlimits:block/thermal_outflow/north" },
+    "facing=south": { "model": "createbeyondlimits:block/thermal_outflow/north", "y": 180 },
+    "facing=west":  { "model": "createbeyondlimits:block/thermal_outflow/north", "y": 270 },
+    "facing=east":  { "model": "createbeyondlimits:block/thermal_outflow/north", "y": 90 },
+    "facing=up":    { "model": "createbeyondlimits:block/thermal_outflow/north", "x": 270 },
+    "facing=down":  { "model": "createbeyondlimits:block/thermal_outflow/north", "x": 90 }
+  }
+}

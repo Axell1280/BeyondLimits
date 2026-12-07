@@ -9,6 +9,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
+import net.axell.createbeyondlimits.client.lodestone.LodestoneIntegration;
 
 // This class will not load on dedicated servers. Accessing client side code from here is safe.
 @Mod(value = BeyondLimits.MODID, dist = Dist.CLIENT)
@@ -24,6 +25,9 @@ public class BeyondLimitsClient {
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
-
+        // Initialize Lodestone post-processors for thermal bloom / heat-haze effects
+        event.enqueueWork(() -> {
+            LodestoneIntegration.init();
+        });
     }
 }

@@ -2,12 +2,19 @@ package net.axell.createbeyondlimits.block;
 
 import net.axell.createbeyondlimits.BeyondLimits;
 import net.axell.createbeyondlimits.block.custom.*;
+import net.axell.createbeyondlimits.block.custom.thermal.ThermalOutflowBlock;
+import net.axell.createbeyondlimits.block.custom.thermal.ThermalPipeBlock;
+import net.axell.createbeyondlimits.block.custom.thermal.ThermalSiphonDrainBlock;
+import net.axell.createbeyondlimits.block.custom.thermal.conductor.ThermalConductorBlock;
+import net.axell.createbeyondlimits.block.rotaries.MechanicalRotaryJointBlock;
+import net.axell.createbeyondlimits.block.rotaries.MechanicalRotaryUnionBlock;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
@@ -16,6 +23,28 @@ public class ModBlocks {
 
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(BeyondLimits.MODID);
+
+
+    public static final Supplier<ThermalPipeBlock> THERMAL_PIPE = BLOCKS.register("thermal_pipe",
+            () -> new ThermalPipeBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_BLOCK)
+                            .noOcclusion()));
+
+    public static final Supplier<ThermalSiphonDrainBlock> THERMAL_SIPHON_DRAIN = BLOCKS.register("thermal_siphon_drain",
+            () -> new ThermalSiphonDrainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_BLOCK)
+                            .noOcclusion()));
+
+    public static final Supplier<ThermalOutflowBlock> THERMAL_OUTFLOW = BLOCKS.register("thermal_outflow",
+            () -> new ThermalOutflowBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_BLOCK)
+                            .noOcclusion()));
+
+    public static final Supplier<ThermalConductorBlock> THERMAL_CONDUCTOR = BLOCKS.register("thermal_conductor",
+            () -> new ThermalConductorBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_BLOCK)
+                            .noOcclusion()
+            ));
 
     public static final Supplier<Block> AROMA_DISPERSER_BLOCK = BLOCKS.register("aroma_disperser",
             () -> new AromaDisperserBlock(
@@ -27,6 +56,29 @@ public class ModBlocks {
                             .sound(SoundType.METAL)
                             .lightLevel(state -> 10)
             ));
+
+    public static final Supplier<Block> SPRINKLER_BLOCK = BLOCKS.register("sprinkler",
+            () -> new SprinklerBlock(BlockBehaviour.Properties.of()
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.METAL)
+                    .strength(1.5f, 2f)
+                    .lightLevel(state -> 4 )
+                    .noOcclusion()));
+
+
+    public static final Supplier<Block> ROTARY_JOINT = BLOCKS.register("rotary_joint",
+            () -> new MechanicalRotaryJointBlock(BlockBehaviour.Properties.of()
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.WOOD)
+                    .strength(1f, 1.5f)
+                    .noOcclusion()));
+
+    public static final Supplier<Block> ROTARY_UNION = BLOCKS.register("rotary_union",
+            () -> new MechanicalRotaryUnionBlock(BlockBehaviour.Properties.of()
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.WOOD)
+                    .strength(1f, 1.5f)
+                    .noOcclusion()));
 
     // --- OTHER BLOCKS ---
 

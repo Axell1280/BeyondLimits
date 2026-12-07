@@ -1,0 +1,15 @@
+{
+  "passes": [
+    {
+      "name": "thermal_heat_haze",
+      "targets": [
+        "minecraft:main"
+      ],
+      "shader": "createbeyondlimits:thermal_heat_haze",
+      "draw": [
+        "color1"
+      ],
+      "clear": true
+    }
+  ]
+}

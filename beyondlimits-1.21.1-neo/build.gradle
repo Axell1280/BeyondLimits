@@ -30,6 +30,21 @@ repositories {
         name = "ModMaven"
         url = "https://modmaven.dev"
     }
+
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+    flatDir {
+        dirs 'libs'
+    }
 }
 
 base {
@@ -92,9 +107,11 @@ dependencies {
     compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
     runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     // 📦 Embedded via JarJar
     implementation(jarJar("curse.maven:fancy-tab-sections-1537163:8074204"))
+    implementation(jarJar("maven.modrinth:lodestonelib:1.8.2-neoforge"))
 
     compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"

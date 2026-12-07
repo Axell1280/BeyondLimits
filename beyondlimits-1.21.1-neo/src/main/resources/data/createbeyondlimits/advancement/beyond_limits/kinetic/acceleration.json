@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:bone_meal" },
+    "title": { "text": "Fast-Track", "color": "gold" },
+    "description": { "text": "Accelerate crop growth using Honey", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/kinetic/complexity",
+  "criteria": {
+    "accelerated": {
+      "trigger": "createbeyondlimits:sprinkler_acceleration"
+    }
+  },
+  "requirements": [ [ "accelerated" ] ]
+}

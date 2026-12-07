@@ -1,0 +1,57 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"render_type": "cutout",
+	"texture_size": [54, 88],
+	"textures": {
+		"6": "createbeyondlimits:block/rotary_joint/joint",
+		"particle": "createbeyondlimits:block/rotary_joint/partic"
+	},
+	"elements": [
+		{
+			"name": "Axis",
+			"from": [-0.1, 6, 6],
+			"to": [16.1, 10, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [12.44444, 0.36364, 13.62963, 3.27273], "rotation": 90, "texture": "#6"},
+				"east": {"uv": [12.44444, 1.45455, 13.62963, 2.18182], "rotation": 270, "texture": "#6"},
+				"south": {"uv": [12.44444, 0.36364, 13.62963, 3.27273], "rotation": 270, "texture": "#6"},
+				"west": {"uv": [12.44444, 1.45455, 13.62963, 2.18182], "rotation": 270, "texture": "#6"},
+				"up": {"uv": [12.44444, 0.36364, 13.62963, 3.27273], "rotation": 270, "texture": "#6"},
+				"down": {"uv": [12.44444, 0.36364, 13.62963, 3.27273], "rotation": 270, "texture": "#6"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": "1.9.0",
+  "credit": "Made with Blockbench",
+  "parent": "createbeyondlimits:block/thermal_outflow/item",
+  "textures": {
+    "1": "createbeyondlimits:block/thermal_pipes",
+    "particle": "createbeyondlimits:block/thermal_pipes"
+  }
+}

@@ -1,0 +1,196 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as configuration cache cannot be reused because file 'build.gradle' has changed.
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\BeyondLimits.java:99: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+    @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                       ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\BeyondLimits.java:99: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+    @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                               ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:98: error: cannot find symbol
+            setStatus(StatusReason.NO_SOURCE);
+            ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:99: error: cannot find symbol
+            releaseOwnedConductors(Set.of());
+            ^
+  symbol:   method releaseOwnedConductors(Set<Object>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:101: error: cannot find symbol
+                triggerAdvancement(ModCriteria.THERMAL_EXTINCTION);
+                ^
+  symbol:   method triggerAdvancement(Supplier<SimpleTrigger>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:109: error: cannot find symbol
+            notifyIfChanged();
+            ^
+  symbol:   method notifyIfChanged()
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:120: error: cannot find symbol
+            if (traversal != null && !traversal.outflows().isEmpty()) {
+                ^
+  symbol:   variable traversal
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:120: error: cannot find symbol
+            if (traversal != null && !traversal.outflows().isEmpty()) {
+                                      ^
+  symbol:   variable traversal
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:121: error: cannot find symbol
+                if (!transfer.hasAcceptingOutflow()) {
+                     ^
+  symbol:   variable transfer
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:122: error: cannot find symbol
+                    setStatus(StatusReason.OUTPUT_FULL);
+                    ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:124: error: cannot find symbol
+                    setStatus(StatusReason.ACTIVE);
+                    ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:127: error: cannot find symbol
+                setStatus(StatusReason.NO_OUTFLOW);
+                ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:147: error: cannot find symbol
+            setStatus(StatusReason.NO_SOURCE);
+            ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:160: error: cannot find symbol
+            triggerAdvancement(ModCriteria.THERMAL_POOL_TAPPED);
+            ^
+  symbol:   method triggerAdvancement(Supplier<SimpleTrigger>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:170: error: cannot find symbol
+            setStatus(StatusReason.NO_OUTFLOW);
+            ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:172: error: cannot find symbol
+            setStatus(StatusReason.OUTPUT_FULL);
+            ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:174: error: cannot find symbol
+            setStatus(StatusReason.ACTIVE);
+            ^
+  symbol:   method setStatus(StatusReason)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:188: error: cannot find symbol
+            triggerAdvancement(ModCriteria.THERMAL_FIRST_FLOW);
+            ^
+  symbol:   method triggerAdvancement(Supplier<SimpleTrigger>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:190: error: cannot find symbol
+                triggerAdvancement(ModCriteria.THERMAL_FULL_FLOW);
+                ^
+  symbol:   method triggerAdvancement(Supplier<SimpleTrigger>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:193: error: cannot find symbol
+                triggerAdvancement(ModCriteria.THERMAL_LOOP_FORMED);
+                ^
+  symbol:   method triggerAdvancement(Supplier<SimpleTrigger>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:196: error: cannot find symbol
+                triggerAdvancement(ModCriteria.THERMAL_PARALLEL_SPLIT);
+                ^
+  symbol:   method triggerAdvancement(Supplier<SimpleTrigger>)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:209: error: cannot find symbol
+        notifyIfChanged();
+        ^
+  symbol:   method notifyIfChanged()
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:218: error: cannot find symbol
+        List<BlockPos> sources = ThermalSourceAnalyzer.collectConnectedSources(level, pos, state);
+                                                                                      ^
+  symbol:   variable pos
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:218: error: cannot find symbol
+        List<BlockPos> sources = ThermalSourceAnalyzer.collectConnectedSources(level, pos, state);
+                                                                                           ^
+  symbol:   variable state
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:221: error: cannot find symbol
+            return farthestSourcePos != BlockPos.ZERO ? farthestSourcePos : pos;
+                                                                            ^
+  symbol:   variable pos
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:226: error: cannot find symbol
+        int maxDist = farthest.distSq(pos);
+                                      ^
+  symbol:   variable pos
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:229: error: cannot find symbol
+            int dist = sourcePos.distSq(pos);
+                                        ^
+  symbol:   variable pos
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\block\entity\thermal\ThermalSiphonDrainBlockEntity.java:310: error: cannot find symbol
+        setStatus(active ? StatusReason.ACTIVE : StatusReason.NO_SOURCE);
+        ^
+  symbol:   method setStatus(active ? S[...]OURCE)
+  location: class ThermalSiphonDrainBlockEntity
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\client\lodestone\ThermalLodestoneHandler.java:27: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = BeyondLimits.MODID, bus = EventBusSubscriber.Bus.GAME, value = Dist.CLIENT)
+                                                ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\client\lodestone\ThermalLodestoneHandler.java:27: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = BeyondLimits.MODID, bus = EventBusSubscriber.Bus.GAME, value = Dist.CLIENT)
+                                                                        ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\client\ModCapabilities.java:10: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = "createbeyondlimits", bus = EventBusSubscriber.Bus.MOD)
+                                                  ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\client\ModCapabilities.java:10: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = "createbeyondlimits", bus = EventBusSubscriber.Bus.MOD)
+                                                                          ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\event\ModCapabilities.java:10: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = BeyondLimits.MODID, bus = EventBusSubscriber.Bus.MOD)
+                                                ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\event\ModCapabilities.java:10: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = BeyondLimits.MODID, bus = EventBusSubscriber.Bus.MOD)
+                                                                        ^
+E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\event\ModCapabilities.java:18: error: cannot find symbol
+                (be, side) -> be.getFluidHandler(side)
+                                ^
+  symbol:   method getFluidHandler(Direction)
+  location: variable be of type ThermalSiphonDrainBlockEntity
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+27 errors
+8 warnings
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///E:/Modding/BeyondLimits/BeyondLimits/beyondlimits-1.21.1-neo/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  E:\Modding\BeyondLimits\BeyondLimits\beyondlimits-1.21.1-neo\src\main\java\net\axell\createbeyondlimits\BeyondLimits.java:99: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+      @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                         ^
+  27 errors
+  8 warnings
+
+* Try:
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2m 28s
+2 actionable tasks: 1 executed, 1 up-to-date
+Configuration cache entry stored.

@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:lava_bucket" },
+    "title": { "text": "Geological Engineer", "color": "red" },
+    "description": { "text": "Convert farmland using the destructive power of lava", "color": "white" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "createbeyondlimits:beyond_limits/kinetic/complexity",
+  "criteria": {
+    "transformed": {
+      "trigger": "createbeyondlimits:sprinkler_transformation"
+    }
+  },
+  "requirements": [ [ "transformed" ] ]
+}
